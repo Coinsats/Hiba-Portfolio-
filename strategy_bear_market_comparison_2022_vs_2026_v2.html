@@ -1,0 +1,218 @@
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#0D1825;color:#fff}
+.wrap{max-width:900px;margin:0 auto;padding:18px}
+.topbar{background:#F7931A;height:5px;border-radius:3px 3px 0 0}
+.header{background:#111B27;padding:14px 20px 12px;border:1px solid #1E2E40;border-top:none}
+.hdr-row{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px}
+.hdr-title{font-size:18px;font-weight:bold;color:#fff}
+.hdr-sub{font-size:10px;color:#8899AA;margin-top:3px;letter-spacing:1px}
+.period-pills{display:flex;gap:10px}
+.pill{padding:5px 14px;border-radius:20px;font-size:9px;font-weight:bold;letter-spacing:1.5px}
+.pill-22{background:#3D0000;color:#FF4444;border:1px solid #FF4444}
+.pill-26{background:#003D26;color:#00D68F;border:1px solid #00D68F}
+.snapshot{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#1E2E40;border:1px solid #1E2E40;margin:10px 0}
+.snap-col{background:#0D1825;padding:10px 16px}
+.snap-label{font-size:8px;color:#8899AA;letter-spacing:1.5px;font-weight:bold;margin-bottom:4px}
+.snap-main{font-size:13px;font-weight:bold}
+.snap-sub{font-size:9px;color:#8899AA;margin-top:2px}
+.table{width:100%;border-collapse:collapse}
+.table tr{border-bottom:1px solid #1A2A3A}
+.table tr:hover{background:rgba(255,255,255,0.02)}
+.col-metric{width:32%;padding:10px 12px 10px 0;font-size:9px;color:#8899AA;font-weight:bold;letter-spacing:0.8px;vertical-align:middle}
+.col-22{width:32%;padding:10px 12px;text-align:right;vertical-align:middle}
+.col-26{width:32%;padding:10px 12px;text-align:right;vertical-align:middle;border-left:2px solid #F7931A}
+.col-hdr{font-size:8px;font-weight:bold;letter-spacing:2px;padding:8px 12px;text-align:right;border-bottom:2px solid #1E2E40}
+.val{font-size:13px;font-weight:bold;display:block}
+.sub{font-size:8px;color:#8899AA;display:block;margin-top:2px}
+.red{color:#FF4444}.green{color:#00D68F}.orange{color:#F7931A}.blue{color:#1E90FF}.gold{color:#FFD700}.white{color:#FFFFFF}.muted{color:#8899AA}
+.badge{display:inline-block;padding:2px 7px;border-radius:3px;font-size:8px;font-weight:bold}
+.b-red{background:rgba(255,68,68,0.15);color:#FF4444;border:1px solid rgba(255,68,68,0.3)}
+.b-green{background:rgba(0,214,143,0.15);color:#00D68F;border:1px solid rgba(0,214,143,0.3)}
+.b-orange{background:rgba(247,147,26,0.15);color:#F7931A;border:1px solid rgba(247,147,26,0.3)}
+.row-group{font-size:7.5px;color:#F7931A;letter-spacing:2px;font-weight:bold;padding:10px 0 4px;border-bottom:1px solid #F7931A;opacity:0.7}
+.verdict{background:#111B27;border:1px solid #1E2E40;border-left:4px solid #00D68F;padding:14px 18px;margin-top:12px}
+.vt{font-size:11px;font-weight:bold;color:#00D68F;margin-bottom:10px;letter-spacing:1px}
+.vline{font-size:9px;color:#AABBCC;line-height:1.8;margin-bottom:6px}
+.underval-box{background:#071525;border:1px solid #1E90FF;border-left:4px solid #1E90FF;border-radius:4px;padding:12px 16px;margin-top:10px}
+.ut{font-size:10px;font-weight:bold;color:#1E90FF;margin-bottom:8px;letter-spacing:1px}
+.uline{font-size:9px;color:#AABBCC;line-height:1.8;margin-bottom:5px}
+.urow{display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid #1E2E40}
+.urow:last-child{border-bottom:none}
+.ulabel{font-size:8.5px;color:#8899AA}
+.u22{font-size:12px;font-weight:bold;color:#FF4444}
+.u26{font-size:12px;font-weight:bold;color:#F7931A}
+.uverdict{font-size:9px;font-weight:bold;color:#FFD700}
+.risk-box{background:#1A0A00;border:1px solid #F7931A;border-radius:4px;padding:10px 14px;margin-top:10px}
+.risk-title{font-size:8px;font-weight:bold;color:#F7931A;letter-spacing:1.5px;margin-bottom:8px}
+.risk-line{font-size:9px;color:#AABBCC;line-height:1.8;margin-bottom:5px}
+.risk-line:last-child{margin-bottom:0}
+.disclaimer{font-size:7px;color:#8899AA;margin-top:10px;text-align:center;line-height:1.6}
+.delta-up{color:#00D68F;font-size:8px}
+.delta-dn{color:#FF4444;font-size:8px}
+</style>
+<div class="wrap">
+<div class="topbar"></div>
+<div class="header">
+  <div class="hdr-row">
+    <div>
+      <div class="hdr-title">Strategy Inc — Bear Market Financial Comparison</div>
+      <div class="hdr-sub">BOTH PERIODS: PEAK NEGATIVE SENTIMENT · BITCOIN BEAR MARKET BOTTOM</div>
+    </div>
+    <div class="period-pills">
+      <div class="pill pill-22">DEC 2022</div>
+      <div class="pill pill-26">JUN 2026</div>
+    </div>
+  </div>
+  <div class="snapshot">
+    <div class="snap-col">
+      <div class="snap-label">CONTEXT — DEC 2022</div>
+      <div class="snap-main red">MSTR $13 &nbsp;·&nbsp; BTC $15,500</div>
+      <div class="snap-sub">Peak fear · Debt exceeded BTC value · Bankruptcy risk discussed openly</div>
+    </div>
+    <div class="snap-col" style="border-left:2px solid #F7931A">
+      <div class="snap-label">CONTEXT — JUN 2026</div>
+      <div class="snap-main orange">MSTR $82.31 &nbsp;·&nbsp; BTC $60,319</div>
+      <div class="snap-sub">Bear market · Negative sentiment · -79% 1Y return · mNAV 0.99</div>
+    </div>
+  </div>
+</div>
+
+<table class="table">
+  <tr>
+    <td class="col-metric"></td>
+    <td class="col-hdr" style="color:#FF4444">DEC 31, 2022</td>
+    <td class="col-hdr" style="color:#F7931A">JUN 27, 2026</td>
+  </tr>
+
+  <tr><td colspan="3" class="row-group">BITCOIN HOLDINGS</td></tr>
+  <tr>
+    <td class="col-metric">NO. OF BTC HELD</td>
+    <td class="col-22"><span class="val white">132,500</span></td>
+    <td class="col-26"><span class="val green">847,363</span><span class="sub"><span class="delta-up">+614,863 BTC (+464%)</span></span></td>
+  </tr>
+  <tr>
+    <td class="col-metric">BTC NAV (TOTAL VALUE)</td>
+    <td class="col-22"><span class="val red">$2.05B</span><span class="sub">132,500 × $15,500</span></td>
+    <td class="col-26"><span class="val green">$51.1B</span><span class="sub">From dashboard &nbsp;<span class="delta-up">+2,390%</span></span></td>
+  </tr>
+  <tr>
+    <td class="col-metric">AVG BTC PURCHASE PRICE</td>
+    <td class="col-22"><span class="val white">$30,397</span></td>
+    <td class="col-26"><span class="val white">$75,653</span></td>
+  </tr>
+
+  <tr><td colspan="3" class="row-group">UNREALIZED P&L ON BTC</td></tr>
+  <tr>
+    <td class="col-metric">UNREALIZED LOSS (BTC)</td>
+    <td class="col-22">
+      <span class="val red">-$1.97B</span>
+      <span class="sub">132,500 × ($15,500 − $30,397)</span>
+    </td>
+    <td class="col-26">
+      <span class="val orange">-$12.99B</span>
+      <span class="sub">847,363 × ($60,319 − $75,653)</span>
+    </td>
+  </tr>
+  <tr>
+    <td class="col-metric">UNREALIZED LOSS %</td>
+    <td class="col-22"><span class="val red">-49.0%</span><span class="sub">BTC 49% below avg cost</span></td>
+    <td class="col-26"><span class="val orange">-20.3%</span><span class="sub"><span class="badge b-green">Smaller % drawdown</span></span></td>
+  </tr>
+
+  <tr><td colspan="3" class="row-group">DEBT & LEVERAGE</td></tr>
+  <tr>
+    <td class="col-metric">TOTAL DEBT</td>
+    <td class="col-22"><span class="val red">$2.38B</span></td>
+    <td class="col-26"><span class="val orange">$6.75B</span></td>
+  </tr>
+  <tr>
+    <td class="col-metric">PREFERRED STOCK</td>
+    <td class="col-22"><span class="val muted">$0</span></td>
+    <td class="col-26"><span class="val orange">$15.47B</span><span class="sub">STRC / STRK / STRF</span></td>
+  </tr>
+  <tr>
+    <td class="col-metric">TOTAL OBLIGATIONS</td>
+    <td class="col-22"><span class="val red">$2.38B</span><span class="sub"><span class="badge b-red">⚠ 116% of BTC NAV</span></span></td>
+    <td class="col-26"><span class="val orange">$22.2B</span><span class="sub"><span class="badge b-orange">43.5% of BTC NAV</span></span></td>
+  </tr>
+  <tr>
+    <td class="col-metric">DEBT ONLY / BTC NAV %</td>
+    <td class="col-22"><span class="val red">115.9%</span><span class="sub" style="color:#FF4444">DEBT > BTC VALUE — underwater</span></td>
+    <td class="col-26"><span class="val green">13.2%</span><span class="sub"><span class="badge b-green">✓ BTC covers debt 7.6×</span></span></td>
+  </tr>
+
+  <tr><td colspan="3" class="row-group">EQUITY & MARKET VALUATION</td></tr>
+  <tr>
+    <td class="col-metric">SHARES OUTSTANDING (BASIC)</td>
+    <td class="col-22"><span class="val white">115.5M</span></td>
+    <td class="col-26"><span class="val white">358.9M</span></td>
+  </tr>
+  <tr>
+    <td class="col-metric">MARKET CAPITALIZATION</td>
+    <td class="col-22"><span class="val red">$1.50B</span><span class="sub">$13 × 115.5M shares</span></td>
+    <td class="col-26"><span class="val green">$29.54B</span><span class="sub">From dashboard</span></td>
+  </tr>
+  <tr>
+    <td class="col-metric">ENTERPRISE VALUE</td>
+    <td class="col-22"><span class="val red">~$3.88B</span><span class="sub">Market Cap + Debt</span></td>
+    <td class="col-26"><span class="val green">$50.36B</span><span class="sub">From dashboard</span></td>
+  </tr>
+  <tr>
+    <td class="col-metric">mNAV (EV ÷ BTC NAV)</td>
+    <td class="col-22"><span class="val red">1.89×</span><span class="sub">EV at 89% premium to underwater BTC</span></td>
+    <td class="col-26"><span class="val green">0.99×</span><span class="sub"><span class="badge b-green">EV ≈ BTC NAV — near fair value</span></span></td>
+  </tr>
+  <tr>
+    <td class="col-metric">EQUITY mNAV (MC ÷ BTC NAV)</td>
+    <td class="col-22"><span class="val red">0.73×</span><span class="sub">27% discount to BTC/share</span></td>
+    <td class="col-26"><span class="val orange">0.58×</span><span class="sub">42% discount to gross BTC/share</span></td>
+  </tr>
+</table>
+
+<!-- VERDICT -->
+<div class="verdict">
+  <div class="vt">✅ VERDICT — STRATEGY IS IN DRAMATICALLY BETTER FINANCIAL POSITION NOW</div>
+  <div class="vline">• <strong style="color:#fff">Debt risk eliminated:</strong> In 2022, debt ($2.38B) exceeded the entire BTC value ($2.05B) — Strategy was technically BTC-negative on paper. Today debt is just 13% of $51B in BTC. The bankruptcy conversation is completely off the table.</div>
+  <div class="vline">• <strong style="color:#fff">Smaller % drawdown:</strong> BTC was -49% below average cost in 2022. Today it's -20.3%. Same bear market fear, significantly less pain relative to cost basis.</div>
+  <div class="vline">• <strong style="color:#fff">Scale advantage is now massive:</strong> 847,363 BTC means every $1,000 BTC move = a $847M swing in NAV. In 2022 it was only $132M. When the bull market returns, the upside is 6.4× larger in absolute dollar terms.</div>
+  <div class="vline">• <strong style="color:#fff">mNAV 0.99 = rational pricing:</strong> In 2022, EV was at 1.89× an already-underwater BTC pile — the market was pricing in extreme faith in BTC recovery. Today EV ≈ BTC NAV, which is disciplined, rational pricing.</div>
+</div>
+
+<!-- UNDERVALUATION BOX -->
+<div class="underval-box">
+  <div class="ut">🔍 IS MSTR MORE UNDERVALUED NOW vs 2022 DESPITE BETTER FINANCIALS?</div>
+  <div class="urow">
+    <span class="ulabel">EQUITY mNAV (Market Cap / BTC NAV)</span>
+    <span><span class="u22">0.73× &nbsp;</span><span style="color:#8899AA;font-size:9px">→</span><span class="u26">&nbsp; 0.58×</span>&nbsp;&nbsp;<span class="uverdict">MORE undervalued now</span></span>
+  </div>
+  <div class="urow">
+    <span class="ulabel">BTC per share (gross)</span>
+    <span><span class="u22">0.001147 BTC/sh &nbsp;</span><span style="color:#8899AA;font-size:9px">→</span><span class="u26">&nbsp; 0.002361 BTC/sh</span>&nbsp;&nbsp;<span class="uverdict">2× more BTC per share now</span></span>
+  </div>
+  <div class="urow">
+    <span class="ulabel">BTC value per share vs stock price</span>
+    <span><span class="u22">$17.77/sh vs $13 (73%) &nbsp;</span><span style="color:#8899AA;font-size:9px">→</span><span class="u26">&nbsp; $142.44/sh vs $82.31 (57.8%)</span></span>
+  </div>
+  <div class="urow" style="border-bottom:none;padding-top:10px">
+    <span class="ulabel" style="color:#FFD700;font-weight:bold">BUT — the full picture</span>
+    <span></span>
+  </div>
+  <div class="uline" style="margin-top:6px">On a gross BTC/share basis, <strong style="color:#fff">YES — MSTR is MORE undervalued now (0.58× vs 0.73×)</strong> despite a far stronger balance sheet. The market is applying a bigger discount today than in 2022.</div>
+  <div class="uline">However, in 2022 preferred stock did not exist. Adjusting for the $15.47B preferred — a senior claim equity holders must "see through" — the net BTC NAV available to equity is $51.1B − $15.47B − $6.75B = <strong style="color:#fff">$28.88B</strong>, or <strong style="color:#fff">~$80.47 per share</strong>. At $82.31, MSTR is trading just 2% above net equity BTC NAV. In 2022, on a net basis, equity NAV was negative (-$330M) yet the stock held $1.5B in market cap — which meant buyers were pricing in BTC recovery with pure faith.</div>
+  <div class="uline" style="margin-top:4px"><strong style="color:#FFD700">Conclusion:</strong> Today's discount looks big on gross BTC/share, but is narrow on a net basis after preferred. In 2022 the entire value came from faith in BTC recovery with no balance sheet support. Today you get balance sheet support AND a discount — which is arguably a better risk/reward entry.</div>
+</div>
+
+<!-- RISKS -->
+<div class="risk-box">
+  <div class="risk-title">⚠ LEGITIMATE RISKS THAT ARE WORSE NOW THAN 2022</div>
+  <div class="risk-line">1. <strong style="color:#fff">Preferred dividends — $1.71B/year in perpetuity:</strong> STRC / STRK / STRF preferred stock pay fixed annual dividends regardless of what BTC does. This obligation did not exist in 2022. It's a recurring cash/BTC drain every year before equity sees a dollar.</div>
+  <div class="risk-line">2. <strong style="color:#fff">43% Amplification cuts both ways:</strong> Strategy's leverage (debt + preferred at 43% of BTC NAV) amplifies gains in a bull market — but also magnifies losses if BTC drops further from here. A 20% BTC decline would wipe ~$10B off NAV while obligations stay fixed. The bigger the BTC stack, the bigger the amplified downside.</div>
+</div>
+
+<div class="disclaimer">
+  Data: Strategy.com dashboard (Jun 27 2026) · Average BTC costs confirmed by user from Strategy's official data<br>
+  Preferred: STRC/STRK/STRF included in obligations · Not financial advice. DYOR.
+</div>
+</div>
