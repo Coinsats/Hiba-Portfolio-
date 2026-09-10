@@ -157,7 +157,7 @@
   .donut-wrap{display:flex; flex-direction:column; align-items:center; gap:18px;}
   .donut{
     width:240px; height:240px; border-radius:50%;
-    background:conic-gradient(var(--gold) 0% 50%, var(--mstr) 50% 90%, var(--asst) 90% 100%);
+    background:conic-gradient(var(--gold) 0% 40%, var(--mstr) 40% 80%, var(--asst) 80% 100%);
     position:relative;
   }
   .donut::after{
@@ -206,13 +206,27 @@
     border:3px solid var(--bg); cursor:pointer; box-shadow:0 0 0 1px var(--gold);
   }
   .range-scale{display:flex; justify-content:space-between; font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--muted); margin-bottom:22px;}
-  .presets{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:30px;}
+  .presets{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:22px;}
   .presets button{
     font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:.03em;
     background:var(--card-2); color:var(--ink-dim); border:1px solid var(--hair-strong);
     padding:8px 14px; border-radius:20px; cursor:pointer; transition:border-color .2s, color .2s;
   }
   .presets button:hover{border-color:var(--gold); color:var(--ink);}
+
+  .mnav-now{
+    display:flex; gap:14px; flex-wrap:wrap; margin-bottom:30px;
+  }
+  .mnav-chip{
+    display:flex; align-items:center; gap:9px; background:var(--card-2); border:1px solid var(--hair-strong);
+    border-radius:10px; padding:10px 16px; font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--ink-dim);
+  }
+  .mnav-chip b{color:var(--ink); font-weight:600;}
+  .mnav-chip .tag{
+    font-size:10px; letter-spacing:.06em; text-transform:uppercase; padding:2px 8px; border-radius:20px;
+  }
+  .mnav-chip .tag.disc{color:var(--red); border:1px solid rgba(226,118,107,0.4);}
+  .mnav-chip .tag.prem{color:var(--green); border:1px solid rgba(95,208,138,0.4);}
 
   .case-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px;}
   @media (max-width:860px){.case-grid{grid-template-columns:1fr;}}
@@ -306,10 +320,10 @@
   <div class="wrap">
     <div class="eyebrow"><span class="num">COINSATS.IO</span></div>
     <h1 class="title">Bitcoin cycle<br><em>investment strategy</em> &amp; plan</h1>
-    <p class="lede">A four-year-cycle playbook for deploying $40,000 across BTC, MSTR and ASST through the back half of this bear market and into the 2026–2029 bull run.</p>
+    <p class="lede">A four-year-cycle playbook for deploying $30,700 across BTC, MSTR and ASST through the back half of this bear market and into the 2026–2029 bull run.</p>
     <div class="meta-row">
-      <div class="meta-item"><div class="k">Capital</div><div class="v mono">$40,000</div></div>
-      <div class="meta-item"><div class="k">Core position</div><div class="v mono">≈0.66 BTC</div></div>
+      <div class="meta-item"><div class="k">Capital</div><div class="v mono">$30,700</div></div>
+      <div class="meta-item"><div class="k">Core position</div><div class="v mono">≈0.392 BTC</div></div>
       <div class="meta-item"><div class="k">Bear ends</div><div class="v mono">Oct 9, 2026</div></div>
       <div class="meta-item"><div class="k">Target exit</div><div class="v mono">Before EOY 2028</div></div>
       <div class="meta-item"><div class="k">Status</div><div class="v mono" style="color:var(--gold-bright)">Pending deployment</div></div>
@@ -370,22 +384,22 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <div class="eyebrow"><span class="num">02</span> Portfolio Allocation</div>
-        <h2 class="h">How the $40,000 is deployed</h2>
-        <p class="sec-sub">Half the capital anchors a core BTC position. The remainder is split across two Bitcoin-treasury equities to add convex, mNAV-driven upside on top of spot.</p>
+        <h2 class="h">How the $30,700 is deployed</h2>
+        <p class="sec-sub">Forty percent anchors a core BTC position, matched by an equal MSTR allocation, with a smaller ASST sleeve rounding out convex, mNAV-driven upside on top of spot.</p>
       </div>
 
       <div class="alloc-layout reveal">
         <div class="donut-wrap">
           <div class="donut">
             <div class="donut-center">
-              <div class="v">$40K</div>
+              <div class="v">$30.7K</div>
               <div class="l">Total capital</div>
             </div>
           </div>
           <div class="legend">
-            <span><i class="sw" style="background:var(--gold)"></i>BTC — 50%</span>
+            <span><i class="sw" style="background:var(--gold)"></i>BTC — 40%</span>
             <span><i class="sw" style="background:var(--mstr)"></i>MSTR — 40%</span>
-            <span><i class="sw" style="background:var(--asst)"></i>ASST — 10%</span>
+            <span><i class="sw" style="background:var(--asst)"></i>ASST — 20%</span>
           </div>
         </div>
 
@@ -396,31 +410,31 @@
           <tbody>
             <tr>
               <td class="asset"><span class="dot-sw" style="background:var(--gold)"></span>Bitcoin</td>
-              <td>50%</td>
-              <td class="num">$20,000</td>
-              <td class="num">$60,000 / BTC</td>
-              <td class="num">0.33 BTC</td>
+              <td>40%</td>
+              <td class="num">$12,280</td>
+              <td class="num">$78,200 / BTC</td>
+              <td class="num">0.1570 BTC</td>
             </tr>
             <tr>
               <td class="asset"><span class="dot-sw" style="background:var(--mstr)"></span>MSTR</td>
               <td>40%</td>
-              <td class="num">$16,000</td>
-              <td class="num">$83.00 / share</td>
-              <td class="num">192.77 shares</td>
+              <td class="num">$12,280</td>
+              <td class="num">$133.00 / share</td>
+              <td class="num">92.33 shares</td>
             </tr>
             <tr>
               <td class="asset"><span class="dot-sw" style="background:var(--asst)"></span>ASST</td>
-              <td>10%</td>
-              <td class="num">$4,000</td>
-              <td class="num">$11.34 / share</td>
-              <td class="num">352.73 shares</td>
+              <td>20%</td>
+              <td class="num">$6,140</td>
+              <td class="num">$27.00 / share</td>
+              <td class="num">227.41 shares</td>
             </tr>
             <tr class="total">
               <td>Total</td>
               <td>100%</td>
-              <td class="num">$40,000</td>
+              <td class="num">$30,700</td>
               <td>—</td>
-              <td class="num">≈0.66 BTC equivalent</td>
+              <td class="num">≈0.392 BTC equivalent</td>
             </tr>
           </tbody>
         </table>
@@ -434,29 +448,34 @@
       <div class="sec-head reveal">
         <div class="eyebrow"><span class="num">03</span> Forward Simulator</div>
         <h2 class="h">Model the portfolio at any Bitcoin price</h2>
-        <p class="sec-sub">Drag the slider to set an assumed BTC price. The BTC leg scales 1:1 with price. The MSTR and ASST legs are repriced from each company's own Bitcoin treasury and basic share count, marked at 1x / 1.5x / 2x of net asset value (mNAV).</p>
+        <p class="sec-sub">Drag the slider to set an assumed BTC price. The BTC leg scales 1:1 with price. The MSTR and ASST legs are repriced from each company's own Bitcoin treasury and basic share count, marked at 1x / 2x / 2.5x of net asset value (mNAV).</p>
       </div>
 
-      <p class="sim-method reveal">Formula per equity: <code>price = mNAV multiple × (company BTC holdings × BTC price) ÷ basic shares outstanding</code> — then multiplied by the 192.77 MSTR / 352.73 ASST shares held.</p>
+      <p class="sim-method reveal">Formula per equity: <code>price = mNAV multiple × (company BTC holdings × BTC price) ÷ basic shares outstanding</code> — then multiplied by the 92.33 MSTR / 227.41 ASST shares held.</p>
 
       <div class="sim-panel reveal">
         <div class="sim-top">
           <div class="label">Assumed BTC price</div>
-          <div class="readout" id="readout">$60,000</div>
+          <div class="readout" id="readout">$78,200</div>
         </div>
-        <input type="range" id="btcSlider" min="40000" max="444000" step="1000" value="60000" aria-label="Assumed BTC price">
+        <input type="range" id="btcSlider" min="40000" max="444000" step="1000" value="78200" aria-label="Assumed BTC price">
         <div class="range-scale"><span>$40,000</span><span>$444,000</span></div>
 
         <div class="presets">
-          <button data-val="60000">Current ≈ $60K</button>
+          <button data-val="78200">Current ≈ $78.2K</button>
           <button data-val="157000">Bear target $157K</button>
           <button data-val="444000">Base target $444K</button>
+        </div>
+
+        <div class="mnav-now">
+          <div class="mnav-chip">MSTR current mNAV <b>0.85x</b><span class="tag disc">discount</span></div>
+          <div class="mnav-chip">ASST current mNAV <b>1.34x</b><span class="tag prem">premium</span></div>
         </div>
 
         <div class="case-grid">
           <div class="case-card bear">
             <div class="ch"><span class="name">Bear</span><span class="mult">1.0x mNAV</span></div>
-            <div class="row"><span>BTC leg (0.33 BTC)</span><span class="val" id="bear-btc">—</span></div>
+            <div class="row"><span>BTC leg (0.1570 BTC)</span><span class="val" id="bear-btc">—</span></div>
             <div class="row"><span>MSTR @ <span class="val" id="bear-mstrpx">—</span></span><span class="val" id="bear-mstr">—</span></div>
             <div class="row"><span>ASST @ <span class="val" id="bear-asstpx">—</span></span><span class="val" id="bear-asst">—</span></div>
             <div class="divider"></div>
@@ -466,8 +485,8 @@
           </div>
 
           <div class="case-card base">
-            <div class="ch"><span class="name">Base</span><span class="mult">1.5x mNAV</span></div>
-            <div class="row"><span>BTC leg (0.33 BTC)</span><span class="val" id="base-btc">—</span></div>
+            <div class="ch"><span class="name">Base</span><span class="mult">2.0x mNAV</span></div>
+            <div class="row"><span>BTC leg (0.1570 BTC)</span><span class="val" id="base-btc">—</span></div>
             <div class="row"><span>MSTR @ <span class="val" id="base-mstrpx">—</span></span><span class="val" id="base-mstr">—</span></div>
             <div class="row"><span>ASST @ <span class="val" id="base-asstpx">—</span></span><span class="val" id="base-asst">—</span></div>
             <div class="divider"></div>
@@ -477,8 +496,8 @@
           </div>
 
           <div class="case-card bull">
-            <div class="ch"><span class="name">Bull</span><span class="mult">2.0x mNAV</span></div>
-            <div class="row"><span>BTC leg (0.33 BTC)</span><span class="val" id="bull-btc">—</span></div>
+            <div class="ch"><span class="name">Bull</span><span class="mult">2.5x mNAV</span></div>
+            <div class="row"><span>BTC leg (0.1570 BTC)</span><span class="val" id="bull-btc">—</span></div>
             <div class="row"><span>MSTR @ <span class="val" id="bull-mstrpx">—</span></span><span class="val" id="bull-mstr">—</span></div>
             <div class="row"><span>ASST @ <span class="val" id="bull-asstpx">—</span></span><span class="val" id="bull-asst">—</span></div>
             <div class="divider"></div>
@@ -489,7 +508,7 @@
         </div>
 
         <div class="sim-footnote">
-          Strategy (MSTR) basic shares outstanding 358,892,000 and treasury of 847,363 BTC as of Jun 21, 2026 (strategy.com). Strive (ASST) basic shares outstanding 81,567,885 (Class A 71,787,867 + Class B 9,780,018) and treasury of 19,864 BTC as of Jun 18, 2026 (SEC 8-K / treasury.strive.com). Model assumes each stock re-rates to the stated mNAV multiple at the chosen BTC price — it does not assume today's market price or discount persists.
+          Strategy (MSTR) basic shares outstanding 420,497,000 (Class A 400,857,000 + Class B 19,640,000) and treasury of 845,050 BTC as of Sep 7, 2026 (strategy.com/shares). Strive (ASST) basic shares outstanding 94,934,558 (Class A 85,696,647 + Class B 9,237,911) and treasury of 24,531 BTC as of Sep 4, 2026 (SEC 8-K). At the stated current prices (BTC $78,200 / MSTR $133 / ASST $27), MSTR trades at ≈0.85x basic mNAV — a discount to its BTC NAV — while ASST trades at ≈1.34x, a premium. Model assumes each stock re-rates to the stated mNAV multiple at the chosen BTC price — it does not assume today's market price or discount persists.
         </div>
       </div>
     </div>
@@ -510,7 +529,7 @@
           <h3>1. Tiered exit at +500%</h3>
           <ol>
             <li>As soon as the portfolio hits +500%, exit the entire position.</li>
-            <li>Top up BTC by 0.33 BTC to restore the core position to 0.66 BTC.</li>
+            <li>Top up BTC by 0.1570 BTC to restore the core position to ≈0.392 BTC.</li>
             <li>Deploy remaining cash back into MSTR and ASST.</li>
             <li>Ride the rest of the cycle and exit fully in Q3 or Q4 2029.</li>
           </ol>
@@ -544,10 +563,10 @@
             <h4>Profit share on exit</h4>
             <p>10% of net profit is due on exit, calculated on gains only — not on the original capital.</p>
             <div class="calc-box">
-              <div class="item"><span class="k">Invested</span><span class="v">$40,000</span></div>
-              <div class="item"><span class="k">Exit value</span><span class="v">$150,000</span></div>
-              <div class="item"><span class="k">Profit</span><span class="v">$110,000</span></div>
-              <div class="item"><span class="k">Commission (10%)</span><span class="v fee">$11,000</span></div>
+              <div class="item"><span class="k">Invested</span><span class="v">$30,700</span></div>
+              <div class="item"><span class="k">Exit value</span><span class="v">$115,000</span></div>
+              <div class="item"><span class="k">Profit</span><span class="v">$84,300</span></div>
+              <div class="item"><span class="k">Commission (10%)</span><span class="v fee">$8,430</span></div>
             </div>
           </div>
         </div>
@@ -584,8 +603,8 @@
       </div>
       <div class="sources">
         DATA SOURCES<br>
-        strategy.com/shares — MSTR shares &amp; BTC, Jun 21 2026<br>
-        treasury.strive.com / SEC 8-K — ASST shares &amp; BTC, Jun 18 2026
+        strategy.com/shares — MSTR shares &amp; BTC, Sep 7 2026<br>
+        SEC 8-K (asst-20260908) — ASST shares &amp; BTC, Sep 4 2026
       </div>
     </div>
   </div>
@@ -593,20 +612,27 @@
 
 <script>
   // ---- constants ----
-  var TOTAL = 40000;
-  var BTC_QTY = 0.33;
-  var MSTR_QTY = 192.77;
-  var ASST_QTY = 352.73;
+  var TOTAL = 30700;
+  var ENTRY_BTC = 78200;
+  var ENTRY_MSTR = 133;
+  var ENTRY_ASST = 27;
+  var ALLOC_BTC = 0.40;
+  var ALLOC_MSTR = 0.40;
+  var ALLOC_ASST = 0.20;
 
-  var MSTR_BTC = 847363;
-  var MSTR_SHARES = 358892000;
-  var ASST_BTC = 19864;
-  var ASST_SHARES = 81567885;
+  var BTC_QTY = (TOTAL * ALLOC_BTC) / ENTRY_BTC;
+  var MSTR_QTY = (TOTAL * ALLOC_MSTR) / ENTRY_MSTR;
+  var ASST_QTY = (TOTAL * ALLOC_ASST) / ENTRY_ASST;
+
+  var MSTR_BTC = 845050;
+  var MSTR_SHARES = 420497000;
+  var ASST_BTC = 24531;
+  var ASST_SHARES = 94934558;
 
   var cases = [
     {key:'bear', mult:1.0},
-    {key:'base', mult:1.5},
-    {key:'bull', mult:2.0}
+    {key:'base', mult:2.0},
+    {key:'bull', mult:2.5}
   ];
 
   function fmtUSD(n){
